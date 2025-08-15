@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <title>
+      Frontend Mentor | Newsletter sign-up form with success message
+    </title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <main class="component-container">
+        <section class="content-wrapper">
+          <div class="form-container">
+            <h1 class="text-1">Stay updated!</h1>
+            <p class="text-2-regular">
+              Join 60,000+ product managers receiving monthly updates on:
+            </p>
+            <ul class="list-wrapper">
+              <li class="list-item">
+                <img
+                  src="assets/images/icon-list.svg"
+                  alt="white checkmark on red background"
+                />
+                <p class="text-2-regular">
+                  Product discovery and building what matters
+                </p>
+              </li>
+              <li class="list-item">
+                <img
+                  src="assets/images/icon-list.svg"
+                  alt="white checkmark on red background"
+                />
+                <p class="text-2-regular">
+                  Measuring to ensure updates are a success
+                </p>
+              </li>
+              <li class="list-item">
+                <img
+                  src="assets/images/icon-list.svg"
+                  alt="white checkmark on red background"
+                />
+                <p class="text-2-regular">And much more!</p>
+              </li>
+            </ul>
+            <form action="" class="form">
+              <div class="email-box">
+                <div class="label-error-box">
+                  <label for="email" class="text-3">Email address</label>
+                  <p class="text-3 error-msg hidden">Valid email required</p>
+                </div>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="email@company.com"
+                  class="text-2-regular"
+                  required
+                />
+              </div>
+
+              <button type="submit" class="button text-2-bold subscribe-btn">
+                Subscribe to monthly newsletter
+              </button>
+            </form>
+          </div>
+          <div class="img-wrapper"></div>
+        </section>
+        <section class="message-box hidden">
+          <img
+            src="assets/images/icon-success.svg"
+            alt="white check on round red background"
+            class="success-icon"
+          />
+          <h1 class="text-1">Thanks for subscribing!</h1>
+          <p class="text-2-regular">
+            A confirmation email has been sent to
+            <span class="text-2-bold">ash@loremcompany.com</span>. Please open
+            it and click the button inside to confirm your subscription.
+          </p>
+
+          <button class="button text-2-bold dismiss-btn">
+            Dismiss message
+          </button>
+        </section>
+      </main>
+    </div>
+
+    <div class="attribution">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge" target="_blank"
+        >Frontend Mentor</a
+      >. Coded by Anna Willis.
+    </div>
+    <script src="main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,321 @@
+@font-face {
+  font-family: "Roboto";
+  src: url("assets/fonts/Roboto-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Roboto";
+  src: url("assets/fonts/Roboto-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --color-primary: hsl(4, 100%, 67%);
+  --color-blue-800: hsl(234, 29%, 20%);
+  --color-blue-700: hsl(235, 18%, 26%);
+  --color-grey: hsl(0, 0%, 58%);
+  --color-white: hsl(0, 0%, 100%);
+  --color-gradient-orange: hsl(15, 100%, 61%);
+  --color-gradient-pink: hsl(346, 100%, 66%);
+  --font-primary: "Roboto", sans-serif;
+  --text-1-size: 3.5rem;
+  --text-1-mobile-size: 2.5rem;
+  --text-2-size: 1rem;
+  --text-3-size: 0.75rem;
+  --letter-spacing-0: 0px;
+  --line-height-sm: 1;
+  --line-height-lg: 1.5;
+  --spacing-100: 0.5rem;
+  --spacing-200: 1rem;
+  --spacing-300: 1.5rem;
+  --spacing-400: 2rem;
+  --spacing-500: 2.5rem;
+  --spacing-600: 3rem;
+  --spacing-800: 4rem;
+  --spacing-900: 4.5rem;
+  --spacing-1300: 6.5rem;
+  --outer-radius: 36px;
+  --radius-sm: 8px;
+  --radius-md: 16px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.text-1 {
+  font-family: var(--font-primary);
+  font-weight: 700;
+  font-size: var(--text-1-size);
+  line-height: var(--line-height-sm);
+  letter-spacing: var(--letter-spacing-0);
+}
+
+.text-2-bold {
+  font-family: var(--font-primary);
+  font-weight: 700;
+  font-size: var(--text-2-size);
+  line-height: var(--line-height-lg);
+  letter-spacing: var(--letter-spacing-0);
+}
+
+.text-2-regular {
+  font-family: var(--font-primary);
+  font-weight: 400;
+  font-size: var(--text-2-size);
+  line-height: var(--line-height-lg);
+  letter-spacing: var(--letter-spacing-0);
+}
+
+.text-3 {
+  font-family: var(--font-primary);
+  font-weight: 700;
+  font-size: var(--text-3-size);
+  line-height: var(--line-height-lg);
+  letter-spacing: var(--letter-spacing-0);
+}
+
+.container {
+  height: 100dvh;
+  min-width: 100dvw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--color-blue-700);
+  position: relative;
+}
+
+.attribution {
+  background: var(--color-white);
+  color: var(--color-blue-800);
+  font-size: 0.75rem;
+  position: absolute;
+  bottom: 1rem;
+  left: 1rem;
+  padding: var(--spacing-100);
+  border-radius: var(--radius-sm);
+}
+
+.attribution a {
+  color: var(--color-blue-700);
+}
+
+.component-container {
+  height: fit-content;
+  width: fit-content;
+  background: var(--color-white);
+  border-radius: var(--outer-radius);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0px 15px 60px 0px hsla(0, 0%, 0%, 0.25);
+}
+
+.content-wrapper {
+  display: flex;
+  gap: var(--spacing-800);
+  align-items: center;
+  margin: var(--spacing-400);
+}
+
+.img-wrapper {
+  background-image: url("assets/images/illustration-sign-up-desktop.svg");
+  width: 25rem;
+  height: 37rem;
+  border-radius: var(--radius-md);
+}
+
+.form-container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-400);
+  width: 23.5rem;
+  height: fit-content;
+  color: var(--color-blue-800);
+}
+
+.list-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-100);
+  list-style: none;
+}
+
+.list-item {
+  display: flex;
+  gap: var(--spacing-200);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-300);
+}
+
+.email-box {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-100);
+}
+
+.label-error-box {
+  display: flex;
+  justify-content: space-between;
+}
+
+.error-msg {
+  color: var(--color-primary);
+}
+
+.email-box input,
+button {
+  height: 3.5rem;
+  border: 1px solid var(--color-grey);
+  border-radius: var(--radius-sm);
+  padding-inline: var(--spacing-200);
+}
+
+.button:focus {
+  outline: 2px solid var(--color-grey);
+  outline-offset: 3px;
+}
+
+.email-box input {
+  outline-color: var(--color-blue-800);
+  color: var(--color-blue-800);
+}
+
+.email-box input::placeholder {
+  color: var(--color-grey);
+}
+
+.email-box input.error {
+  border: 1px solid var(--color-primary);
+  background-color: hsl(4, 100%, 67%, 0.15);
+  outline-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.email-box input.error::placeholder {
+  color: var(--color-primary);
+}
+
+.button {
+  color: var(--color-white);
+  background: var(--color-blue-800);
+  cursor: pointer;
+}
+
+.button:active {
+  background: linear-gradient(
+    to right,
+    var(--color-gradient-orange),
+    var(--color-gradient-pink)
+  );
+}
+
+.message-box {
+  width: 23.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-400);
+  color: var(--color-blue-800);
+  margin: var(--spacing-800);
+}
+
+.success-icon {
+  height: 4rem;
+  width: 4rem;
+}
+
+@media screen and (max-width: 71.25rem) {
+  .content-wrapper {
+    flex-direction: column-reverse;
+    gap: var(--spacing-500);
+    margin: var(--spacing-500);
+  }
+
+  .img-wrapper {
+    background-image: url("assets/images/illustration-sign-up-tablet.svg");
+    width: min(33rem, 100%);
+    height: 22.375rem;
+  }
+
+  .form-container {
+    width: 100%;
+    gap: var(--spacing-300);
+  }
+
+  .form {
+    gap: var(--spacing-200);
+  }
+}
+
+.hidden {
+  display: none;
+}
+
+@media screen and (max-width: 33rem) {
+  .container {
+    justify-content: flex-start;
+    align-items: flex-start;
+  }
+
+  .component-container {
+    min-height: 100dvh;
+    width: 100%;
+    padding: 0;
+    border-radius: 0;
+    align-items: stretch;
+  }
+
+  .content-wrapper {
+    width: 100%;
+    height: 100%;
+    gap: var(--spacing-500);
+    justify-content: flex-start;
+    margin: 0;
+    margin-bottom: var(--spacing-600);
+  }
+
+  .img-wrapper {
+    background-image: url("assets/images/illustration-sign-up-mobile.svg");
+    background-repeat: no-repeat;
+    background-position: top;
+    background-size: contain;
+    width: 100%;
+    min-height: 17.75rem;
+    align-self: center;
+    border-radius: 0 0 var(--radius-md) var(--radius-md);
+  }
+
+  .form-container {
+    width: 100%;
+    align-self: center;
+    padding-inline: var(--spacing-300);
+  }
+
+  .email-box {
+    margin-top: 1rem;
+  }
+
+  .text-1 {
+    font-size: var(--text-1-mobile-size);
+  }
+
+  .message-box {
+    flex-grow: 1;
+    width: 100%;
+    margin: calc(var(--spacing-1300) * 2) var(--spacing-400) var(--spacing-1300);
+  }
+
+  .message-box .button {
+    margin-top: auto;
+    margin-bottom: var(--spacing-800);
+  }
+}
