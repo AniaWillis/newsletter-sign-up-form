@@ -11,9 +11,7 @@
       href="./assets/images/favicon-32x32.png"
     />
 
-    <title>
-      Frontend Mentor | Newsletter sign-up form with success message
-    </title>
+    <title>Newsletter sign-up form</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
@@ -31,37 +29,46 @@
                   src="assets/images/icon-list.svg"
                   alt="white checkmark on red background"
                 />
-                <p class="text-2-regular">
+                <span class="text-2-regular">
                   Product discovery and building what matters
-                </p>
+                </span>
               </li>
               <li class="list-item">
                 <img
                   src="assets/images/icon-list.svg"
                   alt="white checkmark on red background"
                 />
-                <p class="text-2-regular">
+                <span class="text-2-regular">
                   Measuring to ensure updates are a success
-                </p>
+                </span>
               </li>
               <li class="list-item">
                 <img
                   src="assets/images/icon-list.svg"
                   alt="white checkmark on red background"
                 />
-                <p class="text-2-regular">And much more!</p>
+                <span class="text-2-regular">And much more!</span>
               </li>
             </ul>
             <form action="" class="form">
               <div class="email-box">
                 <div class="label-error-box">
                   <label for="email" class="text-3">Email address</label>
-                  <p class="text-3 error-msg hidden">Valid email required</p>
+                  <p
+                    id="email-error"
+                    class="text-3 error-msg hidden"
+                    role="alert"
+                    aria-live="assertive"
+                  >
+                    Valid email required
+                  </p>
                 </div>
                 <input
                   type="email"
                   id="email"
                   name="email"
+                  aria-describedby="email-error"
+                  aria-invalid="false"
                   placeholder="email@company.com"
                   class="text-2-regular"
                   required
@@ -73,7 +80,7 @@
               </button>
             </form>
           </div>
-          <div class="img-wrapper"></div>
+          <div class="bg-wrapper"></div>
         </section>
         <section class="message-box hidden">
           <img
@@ -81,26 +88,26 @@
             alt="white check on round red background"
             class="success-icon"
           />
-          <h1 class="text-1">Thanks for subscribing!</h1>
+          <h2 class="text-1">Thanks for subscribing!</h2>
           <p class="text-2-regular">
             A confirmation email has been sent to
             <span class="text-2-bold">ash@loremcompany.com</span>. Please open
             it and click the button inside to confirm your subscription.
           </p>
 
-          <button class="button text-2-bold dismiss-btn">
+          <button class="button text-2-bold dismiss-btn" type="button">
             Dismiss message
           </button>
         </section>
       </main>
     </div>
 
-    <div class="attribution">
+    <footer class="attribution">
       Challenge by
       <a href="https://www.frontendmentor.io?ref=challenge" target="_blank"
         >Frontend Mentor</a
       >. Coded by Anna Willis.
-    </div>
+    </footer>
     <script src="main.js"></script>
   </body>
 </html>
