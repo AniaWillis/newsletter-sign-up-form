@@ -22,11 +22,16 @@ emailInput.addEventListener("keydown", () => {
 function handleSubscribe(e) {
   e.preventDefault();
 
-  const formData = new FormData(form).entries();
+  const formData = new FormData(form);
 
-  const { email } = Object.fromEntries(formData);
+  const email = formData.get("email");
 
-  if (!email || email.trim() === "" || !emailInput.checkValidity()) {
+  if (
+    !email ||
+    email.trim() === "" ||
+    !email.Input ||
+    !emailInput.checkValidity()
+  ) {
     errorMsg.classList.remove("hidden");
     emailInput.classList.add("error");
     emailInput.setAttribute("aria-invalid", "true");
