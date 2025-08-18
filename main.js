@@ -30,7 +30,7 @@ function handleSubscribe(e) {
     !email ||
     email.trim() === "" ||
     !emailInput ||
-    !emailInput.checkValidity()
+    (emailInput && !emailInput.checkValidity())
   ) {
     errorMsg.classList.remove("hidden");
     emailInput.classList.add("error");
